@@ -3,3 +3,6 @@
 # Fichiers et dossiers générés par Composer
 /vendor/
 /composer.lock
+
+# Local environment configuration
+.env
